@@ -1,0 +1,14 @@
+p{
+    background-color: rgb(128 128 128 / 0.15);
+    font-size: 48px;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-family: "Segoe UI", sans-serif;
+    background-size: cover;
+    display: inline;
+ }
+h1, h2{
+    font-size: 28px;
+    font-family: "Segoe UI Light", sans-serif;
+    color: gray;
+}
